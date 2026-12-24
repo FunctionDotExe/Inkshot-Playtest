@@ -10,6 +10,18 @@ Download **both ZIPs** from the [Windows release](https://github.com/FunctionDot
 2. Create one empty folder. Choose **Extract All** for each ZIP, select that same folder both times and let the folders merge.
 3. Open `Inkshot - The Last Show.exe`. Check **BUILD #471** on the title screen. If the game won't start, check that `Inkshot - The Last Show_Data` contains both `resources.assets` and the `Managed` folder.
 
+**Seeing “CLICK TO PLAY” instead of “Host co-op”?** Close the game. Open **1-Data.zip**, then open its `Inkshot - The Last Show_Data` folder. Copy **`resources.assets`** into the **existing** `Inkshot - The Last Show_Data` folder beside the extracted EXE. It belongs alongside `Managed`. Reopen the EXE from File Explorer.
+
+```text
+Inkshot 471/
+  Inkshot - The Last Show.exe
+  Inkshot - The Last Show_Data/
+    Managed/
+    resources.assets
+```
+
+The two ZIPs are required parts of the same game. Run it from the extracted folder. Opening the EXE inside a ZIP or keeping the two parts in separate folders leaves the install incomplete.
+
 Windows starts with **Arrows + numpad** on a new profile. For **WASD**, choose **Keyboard** in settings and select the WASD preset. Click inside the game to capture the mouse.
 
 ## Play Chapter One together
